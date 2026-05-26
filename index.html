@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GlowBeauty - Makeup Store</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+
+      <div class="logo">GlowBeauty</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="cart">
+        🛍 Cart: <span id="cart-count">0</span>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+      <h1>Beauty Begins Here ✨</h1>
+
+      <p>Discover Premium Makeup Products</p>
+
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+
+    <h2>Our Makeup Collection</h2>
+
+    <div class="products-container">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+
+        <img src="https://images.pexels.com/photos/3373739/pexels-photo-3373739.jpeg" alt="Lipstick">
+
+        <h3>Matte Lipstick</h3>
+
+        <p>$25</p>
+
+        <button onclick="addToCart()">Add to Cart</button>
+
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+
+        <img src="https://images.pexels.com/photos/2536965/pexels-photo-2536965.jpeg" alt="Foundation Kit">
+
+        <h3>Foundation Kit</h3>
+
+        <p>$40</p>
+
+        <button onclick="addToCart()">Add to Cart</button>
+
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+
+        <img src="https://images.pexels.com/photos/2693644/pexels-photo-2693644.jpeg" alt="Eyeshadow">
+
+        <h3>Eyeshadow Palette</h3>
+
+        <p>$35</p>
+
+        <button onclick="addToCart()">Add to Cart</button>
+
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+
+        <img src="https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg" alt="Makeup Brush Set">
+
+        <h3>Makeup Brush Set</h3>
+
+        <p>$30</p>
+
+        <button onclick="addToCart()">Add to Cart</button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Deals Section -->
+  <section class="deals-section" id="deals">
+
+    <h2>Special Beauty Deals 💄</h2>
+
+    <div class="deal-card">
+      <h3>50% OFF Lipsticks</h3>
+
+      <p>Get amazing shades at half price today!</p>
+    </div>
+
+    <div class="deal-card">
+      <h3>Buy 2 Get 1 Free</h3>
+
+      <p>On selected makeup kits and accessories.</p>
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 GlowBeauty | All Rights Reserved</p>
+  </footer>
+
+  <script src="javascript.js"></script>
+
+</body>
+</html>
